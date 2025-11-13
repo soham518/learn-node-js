@@ -1,0 +1,10 @@
+This is a sample dummy text file created for testing purposes.
+You can use this file to check file reading, writing, and processing operations.
+
+Line 1: Lorem ipsum dolor sit amet.
+Line 2: Consectetur adipiscing elit.
+Line 3: Sed do eiusmod tempor incididunt ut labore.
+Line 4: Ut enim ad minim veniam, quis nostrud exercitation.
+Line 5: Duis aute irure dolor in reprehenderit in voluptate.
+
+End of dummy content.
